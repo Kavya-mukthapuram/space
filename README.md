@@ -1,4 +1,4 @@
-# 🚀 Journey to Mars — Interactive UI Experience
+# 🚀 Journey to Mars — Interactive UI
 
 A modern, visually polished web experience that simulates a Mars journey using smooth animations and interactive UI elements.
 
